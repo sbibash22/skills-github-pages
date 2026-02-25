@@ -1,3 +1,4 @@
+#Github Pages
 ---
-title: Welcome to my blog!
+Github Excercise 3: Welcome to my blog!
 ---
